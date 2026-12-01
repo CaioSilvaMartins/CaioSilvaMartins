@@ -6,7 +6,7 @@
 
 **Construindo projetos e aprendendo a cada linha de código.**
 
-[GitHub](https://github.com/caiowp1) · [Projetos](https://github.com/caiowp1?tab=repositories)
+[GitHub](https://github.com/CaioSilvaMartins) · [Projetos](https://github.com/CaioSilvaMartins?tab=repositories)
 
 ✦ ───────────────────────────── ✦
 
@@ -35,7 +35,7 @@ Sou **Caio da Silva Martins**. Por aqui, compartilho projetos que passam por an�
 <tr>
 <td width="50%" valign="top">
 
-### [Análise de renda — Censo 2010](https://github.com/caiowp1/analise-censo-renda-2010)
+### [Análise de renda — Censo 2010](https://github.com/CaioSilvaMartins/analise-censo-renda-2010)
 Análise exploratória de renda com foco em Macapá: qualidade dos dados, testes estatísticos e seleção de atributos.
 
 `Python` · `Pandas` · `Scikit-learn`
@@ -43,7 +43,7 @@ Análise exploratória de renda com foco em Macapá: qualidade dos dados, testes
 </td>
 <td width="50%" valign="top">
 
-### [Sistema de streaming](https://github.com/caiowp1/sistema-de-streaming)
+### [Sistema de streaming](https://github.com/CaioSilvaMartins/sistema-de-streaming)
 Modelagem de dados, geração de registros fictícios e consultas para uma plataforma de filmes.
 
 `MySQL` · `Python` · `SQL`
@@ -53,13 +53,13 @@ Modelagem de dados, geração de registros fictícios e consultas para uma plata
 <tr>
 <td width="50%" valign="top">
 
-### [Jogo da Forca](https://github.com/caiowp1/Jogo-da-Forca)
+### [Jogo da Forca](https://github.com/CaioSilvaMartins/Jogo-da-Forca)
 Um projeto para exercitar lógica de programação por meio de um jogo clássico.
 
 </td>
 <td width="50%" valign="top">
 
-### [Determinantes e Laplace](https://github.com/caiowp1/determinantes-sem-com-Teorema-de-LaPlace)
+### [Determinantes e Laplace](https://github.com/CaioSilvaMartins/determinantes-sem-com-Teorema-de-LaPlace)
 Explorando cálculo de determinantes e o teorema de Laplace através da programação.
 
 </td>
@@ -72,7 +72,7 @@ Explorando cálculo de determinantes e o teorema de Laplace através da programa
 
 ### Vamos construir algo interessante?
 
-[Conheça meus repositórios](https://github.com/caiowp1?tab=repositories)
+[Conheça meus repositórios](https://github.com/CaioSilvaMartins?tab=repositories)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0b1026,50:583c96,100:21c8c3" alt="" />
 
