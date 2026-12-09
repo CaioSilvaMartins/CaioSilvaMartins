@@ -4,17 +4,11 @@
 
 `DADOS` · `DESENVOLVIMENTO`
 
-**Desenvolvo projetos de análise de dados e bancos de dados com Python e SQL, com foco em qualidade dos dados, análise estatística e modelagem.**
-
 </div>
 
 ## Sobre mim
 
-Sou **Caio da Silva Martins** e desenvolvo projetos com **Python e SQL**, explorando análise de dados, estatística e modelagem de bancos de dados.
-
-Em um projeto acadêmico de Ciência de Dados na **UFAM**, fui responsável pela qualidade dos dados, análise estatística e seleção de atributos de um estudo sobre renda com dados do Censo 2010.
-
-Também desenvolvo o **Trama**, um projeto de streaming que reúne modelagem de dados, consultas SQL e uma aplicação com catálogo, contas e assinaturas.
+Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre estudando e me mantendo meus projetos pessoais ativos.
 
 ## Ferramentas
 
