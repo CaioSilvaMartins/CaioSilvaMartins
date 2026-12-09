@@ -86,6 +86,6 @@ A aplicação em desenvolvimento reúne catálogo, contas, favoritos, avaliaçõ
 
 ## Contato
 
-Vamos conversar sobre dados, desenvolvimento ou projetos?
+Vamos conversar?
 
 [E-mail](mailto:caiocsm23@gmail.com)
