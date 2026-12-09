@@ -2,8 +2,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0b1026,50:583c96,100:21c8c3&text=CAIO%20MARTINS&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Caio Martins" />
 
-`DADOS` · `DESENVOLVIMENTO`
-
 </div>
 
 ## Sobre mim
