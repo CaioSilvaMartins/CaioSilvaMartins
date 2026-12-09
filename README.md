@@ -84,4 +84,4 @@ A aplicação em desenvolvimento reúne catálogo, contas, favoritos, avaliaçõ
 
 ## Fale comigo !
 
-[E-mail](mailto:caiocsm23@gmail.com)
+[E-mail](mailto:caiocsm23@gmail.com) · [LinkedIn](https://linkedin.com/in/caio-da-silva-martins)
