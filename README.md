@@ -4,17 +4,17 @@
 
 `DADOS` · `DESENVOLVIMENTO`
 
-**Construindo projetos e aprendendo a cada linha de código.**
-
-[GitHub](https://github.com/CaioSilvaMartins) · [Projetos](https://github.com/CaioSilvaMartins?tab=repositories)
-
-✦ ───────────────────────────── ✦
+**Desenvolvo projetos de análise de dados e bancos de dados com Python e SQL, com foco em qualidade dos dados, análise estatística e modelagem.**
 
 </div>
 
-## Identidade em construção
+## Sobre mim
 
-Sou **Caio da Silva Martins**. Por aqui, compartilho projetos que passam por análise de dados, modelagem de bancos e programação — sempre com curiosidade para entender problemas e transformar ideias em soluções.
+Sou **Caio da Silva Martins** e desenvolvo projetos com **Python e SQL**, explorando análise de dados, estatística e modelagem de bancos de dados.
+
+Em um projeto acadêmico de Ciência de Dados na **UFAM**, fui responsável pela qualidade dos dados, análise estatística e seleção de atributos de um estudo sobre renda com dados do Censo 2010.
+
+Também desenvolvo o **Trama**, um projeto de streaming que reúne modelagem de dados, consultas SQL e uma aplicação com catálogo, contas e assinaturas.
 
 ## Ferramentas
 
@@ -29,52 +29,44 @@ Sou **Caio da Silva Martins**. Por aqui, compartilho projetos que passam por an�
 
 </div>
 
-## Projetos em destaque 
+## Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [Análise de renda — Censo 2010](https://github.com/CaioSilvaMartins/analise-censo-renda-2010)
-Análise exploratória de renda com foco em Macapá: qualidade dos dados, testes estatísticos e seleção de atributos.
 
-`Python` · `Pandas` · `Scikit-learn`
+Responsável pela preparação dos dados, testes estatísticos e seleção de atributos em um estudo acadêmico sobre renda em Macapá e no restante do Brasil.
 
-</td>
-<td width="50%" valign="top">
+O projeto inclui tratamento de inconsistências, análise de desigualdades de renda e avaliação de atributos para uma futura etapa de classificação.
 
-### [Sistema de streaming](https://github.com/CaioSilvaMartins/sistema-de-streaming)
-Modelagem de dados, geração de registros fictícios e consultas para uma plataforma de filmes.
-
-`MySQL` · `Python` · `SQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Jogo da Forca](https://github.com/CaioSilvaMartins/Jogo-da-Forca)
-Um projeto para exercitar lógica de programação por meio de um jogo clássico.
+`Python` · `Pandas` · `SciPy` · `Scikit-learn`
 
 </td>
 <td width="50%" valign="top">
 
-### [Determinantes e Laplace](https://github.com/CaioSilvaMartins/determinantes-sem-com-Teorema-de-LaPlace)
-Explorando cálculo de determinantes e o teorema de Laplace através da programação.
+### [Trama](https://github.com/CaioSilvaMartins/trama)
+
+Projeto de streaming com modelagem de banco de dados, geração de dados fictícios e consultas sobre catálogo, assinaturas e consumo.
+
+A aplicação em desenvolvimento reúne catálogo, contas, favoritos, avaliações e reprodução demonstrativa com retomada.
+
+`MySQL` · `Python` · `SQL` · `FastAPI` · `React` · `TypeScript`
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+## Outros projetos e estudos
 
-✦ ───────────────────────────── ✦
+- **[Jogo da Forca](https://github.com/CaioSilvaMartins/Jogo-da-Forca)** — prática de lógica de programação por meio de um jogo clássico.
+- **[Determinantes e Laplace](https://github.com/CaioSilvaMartins/determinantes-sem-com-Teorema-de-LaPlace)** — exploração do cálculo de determinantes e do teorema de Laplace através da programação.
 
-### Vamos construir algo interessante?
+[Veja todos os repositórios](https://github.com/CaioSilvaMartins?tab=repositories)
 
-[Conheça meus repositórios](https://github.com/CaioSilvaMartins?tab=repositories)
+## Contato
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0b1026,50:583c96,100:21c8c3" alt="" />
+Vamos conversar sobre dados, desenvolvimento ou projetos?
 
-</div>
-
+[E-mail](mailto:caiocsm23@gmail.com)
