@@ -14,7 +14,7 @@ Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre es
 
 ### Linguagens
 
-<div align="center">
+<div align="left">
 
 ![Python](https://img.shields.io/badge/Python-10152d?style=for-the-badge&logo=python&logoColor=79e3df)
 ![SQL](https://img.shields.io/badge/SQL-10152d?style=for-the-badge&logoColor=c9b3ff)
@@ -27,7 +27,7 @@ Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre es
 
 ### Web
 
-<div align="center">
+<div align="left">
 
 ![HTML](https://img.shields.io/badge/HTML-10152d?style=for-the-badge&logo=html5&logoColor=79e3df)
 ![CSS](https://img.shields.io/badge/CSS-10152d?style=for-the-badge&logo=css&logoColor=c9b3ff)
@@ -38,7 +38,7 @@ Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre es
 
 ### Dados e ferramentas
 
-<div align="center">
+<div align="left">
 
 ![MySQL](https://img.shields.io/badge/MySQL-10152d?style=for-the-badge&logo=mysql&logoColor=79e3df)
 ![Pandas](https://img.shields.io/badge/Pandas-10152d?style=for-the-badge&logo=pandas&logoColor=c9b3ff)
