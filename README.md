@@ -6,7 +6,7 @@
 
 ## Sobre mim
 
-Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre estudando e mantendo minhas aplicações pessoais ativos.
+Sou **Caio da Silva Martins** e desenvolvo projetos de todos os tipos, sempre estudando e mantendo minhas aplicações pessoais ativas.
 
 ## Linguagens e ferramentas
 
