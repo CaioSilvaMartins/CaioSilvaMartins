@@ -82,8 +82,6 @@ A aplicação em desenvolvimento reúne catálogo, contas, favoritos, avaliaçõ
 
 [Veja todos os repositórios](https://github.com/CaioSilvaMartins?tab=repositories)
 
-## Contato
-
-Vamos conversar?
+## Fale comigo !
 
 [E-mail](mailto:caiocsm23@gmail.com)
